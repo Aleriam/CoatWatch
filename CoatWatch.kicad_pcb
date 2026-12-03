@@ -89,6 +89,7 @@
 		)
 		(capping no)
 		(filling no)
+		(grid_origin 84 96)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -410,13 +411,13 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "058c6c2b-224e-47f1-9669-509ba7bc923f")
-		(at 136.73 108.44 -90)
+		(at 249.92 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D100"
 			(at 0 -3.5 90)
 			(layer "F.SilkS")
-			(uuid "6c6b2d1d-d344-45a6-a077-7529c8b6711f")
+			(uuid "5690782f-76ca-45e6-88d9-0c5d81ddbe4f")
 			(effects
 				(font
 					(size 1 1)
@@ -427,7 +428,7 @@
 		(property "Value" "LED_Small"
 			(at 0 3.5 90)
 			(layer "F.Fab")
-			(uuid "f7f2c142-bc5c-4553-9795-e816f0d7fa0d")
+			(uuid "add366b6-b6ab-46c5-8c1a-5632409cc4d3")
 			(effects
 				(font
 					(size 1 1)
@@ -440,7 +441,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4c2d715-e4df-4b5b-8ad6-d23148bee497")
+			(uuid "4568984b-d39d-4acf-ae5b-e61471b9ec17")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -453,7 +454,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a2bd430f-9fdb-445c-96ed-3a31f5ab6337")
+			(uuid "361fa1ea-24f8-47ca-9423-f53991a5a5a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1009,7 +1010,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "0601562a-0d28-445e-8d30-d6686b187825")
-		(at 181.88 63.29 -90)
+		(at 295.07 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D9"
@@ -1608,7 +1609,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "0677560d-145b-4634-bc94-c6840e43807c")
-		(at 143.18 69.74 -90)
+		(at 256.37 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D27"
@@ -2207,7 +2208,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "093d0fbd-8ce7-4ca0-83a3-9ddc0b3975d7")
-		(at 168.98 89.09 -90)
+		(at 282.17 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D59"
@@ -2806,7 +2807,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "09ca74b3-36b0-489b-af8f-f9fa360f3525")
-		(at 181.88 95.54 -90)
+		(at 295.07 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D69"
@@ -3405,7 +3406,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "0aae5d29-4e08-49f6-b7b7-38177c49254f")
-		(at 149.63 108.44 -90)
+		(at 262.82 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D98"
@@ -4162,7 +4163,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "0bfc9009-50a2-4c48-8e8d-15b0f9569a66")
-		(at 175.43 63.29 -90)
+		(at 288.62 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D10"
@@ -4761,7 +4762,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "0e4e2ca7-8342-41f9-af34-257fd5ac3e5e")
-		(at 175.43 121.34 -90)
+		(at 288.62 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D118"
@@ -5360,7 +5361,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "0f74b7f7-e282-4db5-857b-bcac95a5961a")
-		(at 156.08 134.24 -90)
+		(at 269.27 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D145"
@@ -5959,7 +5960,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "109b6774-e246-4a0c-84c0-8942827b810d")
-		(at 156.08 82.64 -90)
+		(at 269.27 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D49"
@@ -6558,7 +6559,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "11b40aa6-1ac0-46d2-b929-0ff49b5bdfde")
-		(at 201.23 101.99 -90)
+		(at 314.42 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D78"
@@ -7157,7 +7158,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "11c05e67-99de-4682-be37-c5a79727d7ee")
-		(at 201.23 76.19 -90)
+		(at 314.42 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D30"
@@ -7914,7 +7915,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "121cf812-8812-40d4-a62d-cd59cefd8472")
-		(at 181.88 108.44 -90)
+		(at 295.07 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D93"
@@ -8513,7 +8514,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "14277252-dd19-4720-8556-7ae7a9dd7f8c")
-		(at 149.63 121.34 -90)
+		(at 262.82 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D122"
@@ -9112,7 +9113,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "153c45b5-12e4-4c5a-9c46-ddafe828a381")
-		(at 175.43 76.19 -90)
+		(at 288.62 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D34"
@@ -9711,7 +9712,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "1581df70-1cce-4aac-bbdd-3559ce6e4188")
-		(at 181.88 127.79 -90)
+		(at 295.07 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D129"
@@ -10310,7 +10311,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "175b8a4c-30a1-4729-8e63-28b6fbe55631")
-		(at 156.08 127.79 -90)
+		(at 269.27 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D133"
@@ -10909,7 +10910,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "196565ee-b397-42f3-ac88-9c4854c904e0")
-		(at 201.23 82.64 -90)
+		(at 314.42 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D42"
@@ -11666,7 +11667,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "1c1a99bd-a446-4902-99b8-b604aae6c28b")
-		(at 175.43 95.54 -90)
+		(at 288.62 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D70"
@@ -12265,7 +12266,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "1ef2015f-7ecf-4998-8a5e-ff3d1a068586")
-		(at 207.68 89.09 -90)
+		(at 320.87 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D53"
@@ -13022,7 +13023,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "20fbfb49-a9bc-47f9-bae7-861bdda0810c")
-		(at 156.08 76.19 -90)
+		(at 269.27 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D37"
@@ -13621,7 +13622,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "21011bd6-b0c9-4ee8-b097-269ca86cfdad")
-		(at 207.68 76.19 -90)
+		(at 320.87 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D29"
@@ -14220,7 +14221,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "237a97db-58fb-4c40-b322-7ed28fb62a2e")
-		(at 188.33 108.44 -90)
+		(at 301.52 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D92"
@@ -14819,13 +14820,13 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "2654d444-c190-4ad5-b8df-efbaad83fb5f")
-		(at 136.73 127.79 -90)
+		(at 83.525 104.39 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D136"
 			(at 0 -3.5 90)
 			(layer "F.SilkS")
-			(uuid "0fbea97e-f31b-429c-a9b0-6198bf73f2e2")
+			(uuid "31e06c80-1e8e-4e80-9c4b-32498d548777")
 			(effects
 				(font
 					(size 1 1)
@@ -14834,9 +14835,9 @@
 			)
 		)
 		(property "Value" "LED_Small"
-			(at 0 3.5 90)
+			(at 0 3 90)
 			(layer "F.Fab")
-			(uuid "bd898f8b-e70d-480e-8d77-30b1974e7c1c")
+			(uuid "539a6392-7e3c-4cde-869b-7c9e6a327de5")
 			(effects
 				(font
 					(size 1 1)
@@ -14849,7 +14850,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e9303cc9-2fd7-469b-80cb-c4e617082be1")
+			(uuid "3ba70d52-e4fc-460a-bdb3-dd238a2ba89f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14862,7 +14863,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cdebb99d-115c-4615-a853-6afa3d81b0d6")
+			(uuid "69b2c2cd-f2ae-4c97-a3bd-db1f7c69da3f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15418,7 +15419,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "26bf1ae0-62cf-42c0-892e-6f3c2d68d846")
-		(at 201.23 127.79 -90)
+		(at 314.42 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D126"
@@ -16017,7 +16018,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "27deb969-ede8-4156-986f-3d1afc73310e")
-		(at 175.43 127.79 -90)
+		(at 288.62 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D130"
@@ -16616,7 +16617,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "28be6865-b07f-445b-9e9b-79069163475f")
-		(at 188.33 95.54 -90)
+		(at 301.52 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D68"
@@ -17373,7 +17374,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "29041ba1-6097-4773-826d-f0cae9314c97")
-		(at 207.68 121.34 -90)
+		(at 320.87 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D113"
@@ -17972,7 +17973,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "2b35ab87-14f8-43b6-809a-5f6407733c46")
-		(at 201.23 108.44 -90)
+		(at 314.42 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D90"
@@ -18571,7 +18572,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "2bf8abad-27ef-466d-a4f8-2a2026ee8e79")
-		(at 168.98 114.89 -90)
+		(at 282.17 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D107"
@@ -19170,7 +19171,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "2c24d7ea-a373-423d-8d09-fed4594c782e")
-		(at 188.33 114.89 -90)
+		(at 301.52 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D104"
@@ -19769,7 +19770,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "2fb0e489-4638-4bbe-8818-7a696a9f4994")
-		(at 149.63 63.29 -90)
+		(at 262.82 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D14"
@@ -20368,7 +20369,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "3127295c-bff1-4484-8e73-a4168d25d0b0")
-		(at 188.33 89.09 -90)
+		(at 301.52 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D56"
@@ -20967,7 +20968,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "31ac26f1-bd52-44f0-9246-0a89a9fc11cd")
-		(at 143.18 101.99 -90)
+		(at 256.37 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D87"
@@ -23171,7 +23172,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "38c85a5b-3bb7-4487-b149-3a1ef40c897d")
-		(at 181.88 121.34 -90)
+		(at 295.07 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D117"
@@ -23770,7 +23771,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "39eeb3b7-31c7-48ca-b310-5aaef1b6becb")
-		(at 168.98 82.64 -90)
+		(at 282.17 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D47"
@@ -24369,7 +24370,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "3a1178c3-4c7b-4dd6-8bad-2f01fe7026cd")
-		(at 143.18 121.34 -90)
+		(at 256.37 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D123"
@@ -24968,7 +24969,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "3de3798a-cd2c-4b99-9fac-fce55ed52f82")
-		(at 149.63 89.09 -90)
+		(at 262.82 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D62"
@@ -25567,7 +25568,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "3edb442f-9ad7-4531-87ae-cea11b86c3eb")
-		(at 194.78 69.74 -90)
+		(at 307.97 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D19"
@@ -26166,7 +26167,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "3f79f86c-b78f-455c-a769-d90b6c9d4619")
-		(at 149.63 114.89 -90)
+		(at 262.82 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D110"
@@ -26923,7 +26924,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "40ef0f7a-09cd-4449-94e6-e0a9d94f6081")
-		(at 168.98 127.79 -90)
+		(at 282.17 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D131"
@@ -27522,7 +27523,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4114b394-7128-4523-b5a7-94d8a4b991dc")
-		(at 207.68 134.24 -90)
+		(at 320.87 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D137"
@@ -28121,7 +28122,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4182347b-e085-4f4b-a314-f0f2866a2e88")
-		(at 194.78 76.19 -90)
+		(at 307.97 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D31"
@@ -28720,7 +28721,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "429adc3e-7533-455c-99f1-0137d747a772")
-		(at 201.23 114.89 -90)
+		(at 314.42 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D102"
@@ -29319,7 +29320,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "43e8f5e5-d86f-4892-997e-14cf263c9c6a")
-		(at 194.78 127.79 -90)
+		(at 307.97 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D127"
@@ -29918,7 +29919,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4570578a-855e-469b-becc-b4cdebeae33c")
-		(at 168.98 95.54 -90)
+		(at 282.17 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D71"
@@ -30517,7 +30518,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "46fbf404-2d0d-4102-93a4-bb32813f5904")
-		(at 188.33 101.99 -90)
+		(at 301.52 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D80"
@@ -31116,7 +31117,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "477cac13-bb38-423d-a9f5-7665062d9c4c")
-		(at 143.18 76.19 -90)
+		(at 256.37 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D39"
@@ -31873,7 +31874,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4d25a8b4-f816-4c09-af84-9d97b7fcfd94")
-		(at 168.98 101.99 -90)
+		(at 282.17 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D83"
@@ -32472,7 +32473,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4df6039d-75e8-4a98-90d6-7e3e82f2d4b4")
-		(at 156.08 69.74 -90)
+		(at 269.27 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D25"
@@ -33071,7 +33072,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4ef26d0d-4703-4512-a2cf-f5b039cf4e06")
-		(at 175.43 101.99 -90)
+		(at 288.62 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D82"
@@ -33670,7 +33671,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4f2199aa-3398-4ab4-8d15-c82e85afd4bb")
-		(at 162.53 101.99 -90)
+		(at 275.72 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D84"
@@ -34269,7 +34270,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "4ffa0c91-0b79-47b4-9f18-03d10ee98266")
-		(at 207.68 114.89 -90)
+		(at 320.87 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D101"
@@ -34868,7 +34869,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5294ec9a-4e1c-46d1-826c-f909c740f9b9")
-		(at 143.18 114.89 -90)
+		(at 256.37 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D111"
@@ -35467,7 +35468,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5751097f-bd70-4ea2-b3a8-1d0412b9d544")
-		(at 156.08 121.34 -90)
+		(at 269.27 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D121"
@@ -36066,7 +36067,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "58c4f3d0-88e7-4718-866c-e1054903a577")
-		(at 194.78 108.44 -90)
+		(at 307.97 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D91"
@@ -36665,7 +36666,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "59a6e04e-b783-4a45-a8e9-70d13f51f9d9")
-		(at 149.63 127.79 -90)
+		(at 262.82 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D134"
@@ -37264,7 +37265,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "59e21b53-a6ad-40eb-8c9c-6354020d4db9")
-		(at 156.08 89.09 -90)
+		(at 269.27 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D61"
@@ -37863,7 +37864,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5a504652-46fb-40b9-b2af-750ef0a7aea5")
-		(at 201.23 121.34 -90)
+		(at 314.42 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D114"
@@ -38462,7 +38463,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5c35ddbe-22cf-4431-a110-03965b7a0bd3")
-		(at 181.88 134.24 -90)
+		(at 295.07 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D141"
@@ -39061,7 +39062,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5d564f18-c34f-44f8-846d-c6f0946fcd7d")
-		(at 181.88 82.64 -90)
+		(at 295.07 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D45"
@@ -39660,7 +39661,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5da6d249-b7c1-470f-8d17-dedabd14fcf1")
-		(at 162.53 114.89 -90)
+		(at 275.72 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D108"
@@ -40259,7 +40260,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "5e73a661-ee5d-4923-9f00-eea7b41405c9")
-		(at 175.43 108.44 -90)
+		(at 288.62 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D94"
@@ -41016,7 +41017,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "6711ad3a-f3cc-4f52-a26b-33c7dd0be356")
-		(at 149.63 134.24 -90)
+		(at 262.82 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D146"
@@ -41615,7 +41616,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "693940bc-49c9-4721-bb76-6bc9bf1ac133")
-		(at 149.63 82.64 -90)
+		(at 262.82 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D50"
@@ -42372,7 +42373,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "6c5937d9-c87a-4147-b769-3d425ddaf3f7")
-		(at 149.63 69.74 -90)
+		(at 262.82 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D26"
@@ -42971,7 +42972,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "6c5dd08a-a8bf-4dc5-af69-8f32b9116bda")
-		(at 162.53 121.34 -90)
+		(at 275.72 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D120"
@@ -43570,7 +43571,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "6f04fb55-2751-4bd1-8484-cc7ae8b016c3")
-		(at 175.43 114.89 -90)
+		(at 288.62 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D106"
@@ -44169,7 +44170,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "700faf04-6ef3-468d-bddd-3e6287c7e341")
-		(at 207.68 127.79 -90)
+		(at 320.87 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D125"
@@ -44768,7 +44769,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "707087e3-0157-4011-8fc0-c2b2c262085d")
-		(at 181.88 114.89 -90)
+		(at 295.07 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D105"
@@ -45367,7 +45368,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "71547673-bd73-4d4a-8d3a-f6e97cca7454")
-		(at 181.88 101.99 -90)
+		(at 295.07 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D81"
@@ -45966,7 +45967,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "73699a75-6d71-4a6c-a1ee-ed71fa8bf8bc")
-		(at 201.23 63.29 -90)
+		(at 314.42 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D6"
@@ -46846,7 +46847,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "77632611-64cb-450e-99f5-59b0446006ac")
-		(at 162.53 127.79 -90)
+		(at 275.72 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D132"
@@ -47604,7 +47605,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7ae57b5e-823c-4551-9a1e-7d6100ed98fd")
-		(at 194.78 121.34 -90)
+		(at 307.97 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D115"
@@ -48203,7 +48204,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7b2b6d13-c9d4-46d1-8835-ab878e0f6d01")
-		(at 207.68 69.74 -90)
+		(at 320.87 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D17"
@@ -48802,7 +48803,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7b771a53-0141-4a06-9635-5b0f7ee4b3a5")
-		(at 162.53 76.19 -90)
+		(at 275.72 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D36"
@@ -49401,7 +49402,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7bc345d3-4465-4abd-8f96-9a3723feeb44")
-		(at 201.23 134.24 -90)
+		(at 314.42 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D138"
@@ -50000,7 +50001,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7da6ec44-3ead-4a43-a077-cc8f977e358a")
-		(at 156.08 95.54 -90)
+		(at 269.27 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D73"
@@ -50599,7 +50600,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7dbdfa66-dd77-492c-b0eb-448d805751d0")
-		(at 136.73 95.54 -90)
+		(at 249.92 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D76"
@@ -51198,7 +51199,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "7e0d655a-3343-49c8-af2e-02fa4e8412a7")
-		(at 175.43 69.74 -90)
+		(at 288.62 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D22"
@@ -51797,7 +51798,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "800884c2-b0f8-42d1-bcda-604bf222efd3")
-		(at 162.53 82.64 -90)
+		(at 275.72 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D48"
@@ -52396,7 +52397,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "82f55200-157b-497c-80ec-39ed774b0b01")
-		(at 188.33 63.29 -90)
+		(at 301.52 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D8"
@@ -52995,7 +52996,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "83096e59-e98d-4099-928d-e8d862b86d0d")
-		(at 162.53 63.29 -90)
+		(at 275.72 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D12"
@@ -53752,7 +53753,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "8508f5c6-2a7b-4413-b391-c3355b143ccc")
-		(at 168.98 108.44 -90)
+		(at 282.17 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D95"
@@ -54351,7 +54352,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "870dd663-72c7-4dc0-8c11-2c644f6cedc6")
-		(at 162.53 108.44 -90)
+		(at 275.72 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D96"
@@ -54950,7 +54951,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "8775d2ea-c2e2-4556-90c1-90c8dbc57451")
-		(at 168.98 63.29 -90)
+		(at 282.17 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D11"
@@ -55549,7 +55550,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "880c7694-6e37-4dae-98ce-7484a539fa51")
-		(at 143.18 134.24 -90)
+		(at 256.37 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D147"
@@ -56306,7 +56307,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "891c8713-72b1-4b1d-97e7-7c91457bbb2e")
-		(at 168.98 69.74 -90)
+		(at 282.17 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D23"
@@ -57221,7 +57222,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "8c8a674b-47f2-4013-b33c-c29d3167c834")
-		(at 136.73 69.74 -90)
+		(at 249.92 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D28"
@@ -57820,7 +57821,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "8cb79956-2ca2-4147-8a18-295deeefbb49")
-		(at 149.63 95.54 -90)
+		(at 262.82 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D74"
@@ -59489,7 +59490,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "901aced7-d250-4d1b-abf6-9e1b0e6a6376")
-		(at 162.53 95.54 -90)
+		(at 275.72 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D72"
@@ -60088,7 +60089,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "90d199a0-73fd-4575-9a21-3b154f9eb1e4")
-		(at 162.53 134.24 -90)
+		(at 275.72 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D144"
@@ -61125,7 +61126,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "94c63d89-e466-45fc-9dd6-0438c7ae43d6")
-		(at 181.88 69.74 -90)
+		(at 295.07 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D21"
@@ -62284,7 +62285,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "9bb76648-9e08-4f60-8c50-1cf8ae87d27d")
-		(at 136.73 101.99 -90)
+		(at 249.92 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D88"
@@ -62883,7 +62884,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "9d40d263-06e0-4ccd-b8b0-0e293e5924b6")
-		(at 194.78 89.09 -90)
+		(at 307.97 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D55"
@@ -63482,7 +63483,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "9d4ba715-79d8-4022-976f-57329e82c97a")
-		(at 201.23 69.74 -90)
+		(at 314.42 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D18"
@@ -64081,13 +64082,13 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "9e11a153-8aa2-4cfc-8bfd-9d85c8265d70")
-		(at 136.73 114.89 -90)
+		(at 249.92 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D112"
 			(at 0 -3.5 90)
 			(layer "F.SilkS")
-			(uuid "331b98e3-f5cf-4a84-97ff-0970d33ced41")
+			(uuid "7f2e8f1a-3b26-41be-99af-fed7da0f9650")
 			(effects
 				(font
 					(size 1 1)
@@ -64098,7 +64099,7 @@
 		(property "Value" "LED_Small"
 			(at 0 3.5 90)
 			(layer "F.Fab")
-			(uuid "f454db54-f20e-4a10-8681-dc888c092ca6")
+			(uuid "1c1b5c71-71a2-42e4-a230-748a6b0b6468")
 			(effects
 				(font
 					(size 1 1)
@@ -64111,7 +64112,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "37f6326e-4373-4912-a7eb-fa6dd5028459")
+			(uuid "6e8c7655-695e-4809-bb87-08aff955fbd0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -64124,7 +64125,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d227648d-104f-4a18-b7c6-d46481c174bd")
+			(uuid "84435eca-d496-4f94-a90a-58da55952095")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -64680,7 +64681,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "9e157fa5-98c7-4af6-b51c-ecea74d812e9")
-		(at 181.88 89.09 -90)
+		(at 295.07 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D57"
@@ -65279,7 +65280,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "a081707d-1cb6-4149-a73d-b51f87b387ca")
-		(at 168.98 121.34 -90)
+		(at 282.17 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D119"
@@ -65878,7 +65879,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "a09f36e7-f780-480f-852b-c84e49056132")
-		(at 188.33 127.79 -90)
+		(at 301.52 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D128"
@@ -66477,7 +66478,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "a351e953-8e78-491a-8a24-df285af5cf53")
-		(at 194.78 101.99 -90)
+		(at 307.97 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D79"
@@ -67393,7 +67394,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ac89441a-e531-42ff-aff4-ef00eb9581af")
-		(at 201.23 89.09 -90)
+		(at 314.42 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D54"
@@ -67992,7 +67993,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ac934fe4-2705-4ead-b848-1bd34965b9c4")
-		(at 188.33 82.64 -90)
+		(at 301.52 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D44"
@@ -68591,7 +68592,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ad5807c1-45b0-4045-b7ff-9599e34ab07c")
-		(at 143.18 108.44 -90)
+		(at 256.37 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D99"
@@ -69190,7 +69191,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "b54e1bab-c4f9-44ee-ad49-f57d9debf8bb")
-		(at 149.63 76.19 -90)
+		(at 262.82 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D38"
@@ -70022,7 +70023,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "b6f4536b-85e4-4d08-8a62-6f3d00750153")
-		(at 175.43 134.24 -90)
+		(at 288.62 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D142"
@@ -70937,7 +70938,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "b9f2544e-b7ff-4327-a638-d12c7bafe66a")
-		(at 188.33 121.34 -90)
+		(at 301.52 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D116"
@@ -71536,7 +71537,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "bb0a3d79-0e63-4ddc-bed3-b614fa65f2b3")
-		(at 207.68 108.44 -90)
+		(at 320.87 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D89"
@@ -72135,7 +72136,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "bbc23cd8-754b-48ed-8bef-85b43331aeb3")
-		(at 136.73 82.64 -90)
+		(at 249.92 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D52"
@@ -72734,13 +72735,13 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "bc741aca-f942-4d27-a294-28024ab01a6c")
-		(at 136.73 134.24 -90)
+		(at 76.925 98.39 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D148"
 			(at 0 -3.5 90)
 			(layer "F.SilkS")
-			(uuid "bb75c9d6-c88d-446e-ae92-24821b275b81")
+			(uuid "794224d3-311d-4923-90ba-3a156086852d")
 			(effects
 				(font
 					(size 1 1)
@@ -72751,7 +72752,7 @@
 		(property "Value" "LED_Small"
 			(at 0 3.5 90)
 			(layer "F.Fab")
-			(uuid "d591dd36-84f2-4d51-93fb-2c3bcdf3ab06")
+			(uuid "fcca9d59-8a32-46d8-b19d-b7d3c02b519a")
 			(effects
 				(font
 					(size 1 1)
@@ -72764,7 +72765,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "354bda4e-c559-4acd-b7fb-43826ad004a8")
+			(uuid "f7e758dc-97c6-4eab-8654-c6f8d5b9e585")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -72777,7 +72778,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5fd655ec-e3bf-44a9-8876-dbe4f6119700")
+			(uuid "492ea11c-2877-423f-b8af-2da968193e9f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73333,7 +73334,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "c104bd7e-7773-4365-b6ee-bd37bd8afca4")
-		(at 194.78 114.89 -90)
+		(at 307.97 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D103"
@@ -74090,7 +74091,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "c2da3135-7884-44db-b33f-4f2724125d92")
-		(at 143.18 127.79 -90)
+		(at 256.37 104.24 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D135"
@@ -74689,7 +74690,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "c7fb56d8-5680-4627-9074-314bfee91bdd")
-		(at 162.53 69.74 -90)
+		(at 275.72 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D24"
@@ -75446,7 +75447,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "cb7ad24a-dad8-49fb-8da2-c13a4789a884")
-		(at 149.63 101.99 -90)
+		(at 262.82 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D86"
@@ -76045,7 +76046,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "cb8b2aa1-b0f4-4e62-8031-08f68265ddcb")
-		(at 162.53 89.09 -90)
+		(at 275.72 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D60"
@@ -76644,7 +76645,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "cb9e7063-6810-4a78-bb7e-8bf100f3e96b")
-		(at 188.33 134.24 -90)
+		(at 301.52 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D140"
@@ -77243,7 +77244,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "cdaed143-45f2-4c8e-ae7a-b3820c33167e")
-		(at 156.08 108.44 -90)
+		(at 269.27 84.89 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D97"
@@ -77842,7 +77843,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ce47d4e1-5b8a-43db-a8fe-d12df0e80c94")
-		(at 207.68 101.99 -90)
+		(at 320.87 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D77"
@@ -78441,7 +78442,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "d089176b-25d2-4a0c-b8e9-025e14c88115")
-		(at 207.68 82.64 -90)
+		(at 320.87 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D41"
@@ -79040,7 +79041,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "d3294f9d-77aa-4638-907b-34614708682b")
-		(at 156.08 63.29 -90)
+		(at 269.27 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D13"
@@ -79639,7 +79640,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "d886a569-0b89-47af-94bd-bf00d410a9f4")
-		(at 168.98 76.19 -90)
+		(at 282.17 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D35"
@@ -80238,7 +80239,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "d93b422f-4a7e-48e3-b395-529c632b810f")
-		(at 175.43 89.09 -90)
+		(at 288.62 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D58"
@@ -80837,7 +80838,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "d9964108-2223-4594-859f-8b568a326d46")
-		(at 207.68 95.54 -90)
+		(at 320.87 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D65"
@@ -81436,7 +81437,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "da7707b3-b01a-4c3d-8b58-46f626675650")
-		(at 188.33 69.74 -90)
+		(at 301.52 46.19 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D20"
@@ -82035,7 +82036,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "dab68152-8d32-4ebb-9017-3c4a93a0d9c4")
-		(at 156.08 101.99 -90)
+		(at 269.27 78.44 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D85"
@@ -82634,7 +82635,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "dade30bd-9670-4c5d-b2e1-c0f4b246c955")
-		(at 168.98 134.24 -90)
+		(at 282.17 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D143"
@@ -83233,13 +83234,13 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "dd77419b-8b77-4dd7-a1d7-ad84dec9574c")
-		(at 136.73 121.34 -90)
+		(at 249.92 97.79 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D124"
 			(at 0 -3.5 90)
 			(layer "F.SilkS")
-			(uuid "8c9b8f1b-79dd-43ff-8a61-ef4f6e3f6a04")
+			(uuid "faca3ffc-9797-4ec1-b307-966e462eaa17")
 			(effects
 				(font
 					(size 1 1)
@@ -83250,7 +83251,7 @@
 		(property "Value" "LED_Small"
 			(at 0 3.5 90)
 			(layer "F.Fab")
-			(uuid "8db825c8-aaaf-45f7-904e-364f7c40e808")
+			(uuid "44374fd0-e5b3-4949-98b2-17e08d3a03af")
 			(effects
 				(font
 					(size 1 1)
@@ -83263,7 +83264,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7544709-e97f-447b-b7c8-b29013234d70")
+			(uuid "f2fbfba3-c443-4720-90f3-10177646fa74")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83276,7 +83277,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f6ba48d6-2d59-4a48-9c4a-65754b5fd1bd")
+			(uuid "cf395efb-f80f-499a-9e9b-5a7719eaa6dc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83990,7 +83991,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "e3f06b78-2ec0-49a2-bb69-0dff3096c77b")
-		(at 143.18 63.29 -90)
+		(at 256.37 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D15"
@@ -84589,7 +84590,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "e4942d0f-d2c2-457e-bbd0-ee955b85a6d1")
-		(at 194.78 95.54 -90)
+		(at 307.97 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D67"
@@ -85188,7 +85189,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "e566e7fb-e580-4c85-b6ba-8cfd341d7096")
-		(at 143.18 89.09 -90)
+		(at 256.37 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D63"
@@ -85787,7 +85788,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "e6218326-5cfe-42e2-a994-3f11aa8eddd6")
-		(at 194.78 63.29 -90)
+		(at 307.97 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D7"
@@ -86392,7 +86393,7 @@
 		(property "Reference" "U2"
 			(at 0 -3.3 0)
 			(layer "F.SilkS")
-			(uuid "e5c24c74-7686-4496-ba55-1ee6da127860")
+			(uuid "73f73cc9-9b55-46f3-98b8-f71132e3098b")
 			(effects
 				(font
 					(size 1 1)
@@ -86401,9 +86402,9 @@
 			)
 		)
 		(property "Value" "IS31FL3731-QF"
-			(at -9.0625 2.8 0)
+			(at -9.5625 2.8 0)
 			(layer "F.Fab")
-			(uuid "9a143236-65d8-45a8-9e53-125957fa10b4")
+			(uuid "c795cd3f-6bcb-4c0a-ae8b-406f94bdbe76")
 			(effects
 				(font
 					(size 1 1)
@@ -86415,7 +86416,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2bc413d-6d4c-4d9a-b26a-c0c3bde9c9b3")
+			(uuid "490a1e9b-ff43-478a-bab3-b860408413dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -86426,7 +86427,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2fc48ed0-5ee5-4690-8d6a-1244736b8902")
+			(uuid "d1db3ef1-b334-4352-a4c0-22749d608867")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -87109,7 +87110,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ebc3e4b2-7687-42d8-8a9e-c26f04e30c43")
-		(at 188.33 76.19 -90)
+		(at 301.52 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D32"
@@ -87708,7 +87709,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "edde8920-4b41-4721-961f-329254fa97c8")
-		(at 207.68 63.29 -90)
+		(at 320.87 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D5"
@@ -88307,7 +88308,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "f0a64639-27ea-4e2b-95e4-94dd38d4ba9e")
-		(at 136.73 89.09 -90)
+		(at 249.92 65.54 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D64"
@@ -88906,7 +88907,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "f2911ee2-3648-40ed-9702-37c68e9d40c9")
-		(at 181.88 76.19 -90)
+		(at 295.07 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D33"
@@ -89786,7 +89787,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "f3439696-17e7-41d9-b4ba-b4ccb522c183")
-		(at 201.23 95.54 -90)
+		(at 314.42 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D66"
@@ -90385,7 +90386,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "f46e98b3-d1cd-4168-8c19-dd1e86510859")
-		(at 194.78 82.64 -90)
+		(at 307.97 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D43"
@@ -90984,7 +90985,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "fa834b29-aaf4-4463-a0e4-16699a3783f3")
-		(at 136.73 76.19 -90)
+		(at 249.92 52.64 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D40"
@@ -91583,7 +91584,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "facbffe7-3662-417b-9a8f-0e411dc14ff4")
-		(at 194.78 134.24 -90)
+		(at 307.97 110.69 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D139"
@@ -92182,7 +92183,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "fc2e1c23-9724-43d8-bf65-7f997760666a")
-		(at 136.73 63.29 -90)
+		(at 249.92 39.74 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D16"
@@ -93542,7 +93543,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "fe66bd08-1635-4332-9494-3306802627ad")
-		(at 143.18 82.64 -90)
+		(at 256.37 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D51"
@@ -94141,7 +94142,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "feaed833-6b35-4da4-a9dd-14c74891952e")
-		(at 175.43 82.64 -90)
+		(at 288.62 59.09 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D46"
@@ -94740,7 +94741,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ff27e77f-109d-4b14-b3f3-23a83ca9279e")
-		(at 156.08 114.89 -90)
+		(at 269.27 91.34 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D109"
@@ -95339,7 +95340,7 @@
 	(footprint "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
 		(layer "F.Cu")
 		(uuid "ff8a9458-409d-44f8-90f9-9c44219ec174")
-		(at 143.18 95.54 -90)
+		(at 256.37 71.99 -90)
 		(descr "Cree XHP50, 3V, high density, https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf")
 		(tags "LED Cree XHP50")
 		(property "Reference" "D75"
