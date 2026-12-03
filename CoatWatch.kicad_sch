@@ -9694,6 +9694,16 @@
 	)
 	(wire
 		(pts
+			(xy 10.16 52.07) (xy 16.51 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bce09ca-dd0e-44c7-b183-34d864096e1a")
+	)
+	(wire
+		(pts
 			(xy 204.47 68.58) (xy 209.55 68.58)
 		)
 		(stroke
@@ -13151,7 +13161,7 @@
 		)
 		(uuid "44e78b3e-4ad1-4e8f-9fd9-a3072b90a7eb")
 	)
-	(label "GPIO4"
+	(label "GPIO3"
 		(at 40.64 111.76 0)
 		(effects
 			(font
@@ -13451,7 +13461,7 @@
 		)
 		(uuid "948c0ef8-197e-4381-b28b-b2ed01553120")
 	)
-	(label "GPIO3"
+	(label "GPIO4"
 		(at 40.64 109.22 0)
 		(effects
 			(font
@@ -13500,6 +13510,16 @@
 			(justify left bottom)
 		)
 		(uuid "a73be80c-d934-4b54-ab35-a91dd3d1e664")
+	)
+	(label "VBAT"
+		(at 245.11 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a877085b-eee0-472a-8748-dae06e71f61d")
 	)
 	(label "VIN"
 		(at 87.63 30.48 0)
@@ -13570,6 +13590,16 @@
 			(justify left bottom)
 		)
 		(uuid "b9b4ca46-e096-4164-b644-3d74b8fce485")
+	)
+	(label "GPIO4"
+		(at 10.16 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba250ce4-030f-48ff-adef-95b1baacabf8")
 	)
 	(label "GND"
 		(at 64.77 64.77 0)
